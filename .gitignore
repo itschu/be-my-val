@@ -1,0 +1,58 @@
+
+# Node
+node_modules/
+
+# Composer (vendor dependencies)
+vendor/
+composer.phar
+
+# Environment files
+.env
+
+# Logs and runtime artifacts
+/logs/*
+!/logs/.gitignore
+!/logs/.htaccess
+*.log
+
+# Uploads (keep .htaccess / gitkeep if present)
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
+
+# Traycer artifacts (local tooling)
+.traycer/
+
+# Build / distribution
+/dist/
+/build/
+
+# PHPUnit / test caches
+.phpunit.result.cache
+phpunit.xml.cache
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
+
+tickets
+specs
+
+design-template
+
+test-db.php
+
+AGENTS.md
+
+.claude
